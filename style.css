@@ -1,0 +1,52 @@
+:root {
+  --ink: #1b1b17;
+  --paper: #f3ead3;
+  --green: #3d5a2a;
+  --line: #d9c9a3;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+  line-height: 1.8;
+}
+main {
+  max-width: 40em;
+  margin-inline: auto;
+  padding: 3em 1.25em 4em;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-block-end: 2em;
+}
+header img {
+  width: 4.5em;
+  height: 4.5em;
+  border-radius: 50%;
+}
+h1 {
+  margin: 0;
+  font-size: 1.6em;
+  color: var(--green);
+}
+h2 {
+  margin-block: 2em 0.5em;
+  padding-block-end: 0.25em;
+  border-block-end: 2px solid var(--line);
+  font-size: 1.15em;
+}
+a {
+  color: var(--green);
+}
+footer {
+  margin-block-start: 3em;
+  padding-block-start: 1em;
+  border-block-start: 2px solid var(--line);
+  font-size: 0.9em;
+}
